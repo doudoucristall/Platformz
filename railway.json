@@ -1,0 +1,22 @@
+{
+  "build": {
+    "builder": "heroku/nodejs"
+  },
+  "deploy": {
+    "startCommand": "npm start"
+  },
+  "variables": [
+    {
+      "key": "PORT",
+      "value": "5000"
+    },
+    {
+      "key": "JWT_SECRET",
+      "value": "change_this_secret"
+    },
+    {
+      "key": "DATABASE_PATH",
+      "value": "/data/platformz.db"
+    }
+  ]
+}
