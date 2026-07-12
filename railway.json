@@ -1,10 +1,5 @@
 {
-  "build": {
-    "builder": "heroku/nodejs"
-  },
-  "deploy": {
-    "startCommand": "npm start"
-  },
+  "startCommand": "npm start",
   "variables": [
     {
       "key": "PORT",
